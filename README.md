@@ -1,2 +1,2 @@
 # CampusNotes
-College notes and PYQ sharing platform
+College notes and PYQ sharing platform for campus stdudent.
