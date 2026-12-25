@@ -1,6 +1,4 @@
 # CampusNotes
-# CampusNotes
-
 A web platform where college students can upload, search, and
 download notes and previous year question papers (PYQs),
 organized by branch, semester, subject, and unit.
